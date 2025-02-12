@@ -1,6 +1,5 @@
-**ListeDesProjets javascript**
 
-*******
+***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
 | Common   | ? | ? | ...|
