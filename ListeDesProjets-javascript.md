@@ -2,8 +2,8 @@ ListeDesProjets javascript
 
 | Nom       | Status | Notes                                    |
 |----------|----|-----------------------------------------------|
-| Alice    | 25 | Paris zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz
-                         zzzzzzzzzzzzzzzzzzzzzzzzzzzzz                                        |
+| Alice    | 25 | Paris zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz   |
+|          |    |          zzzzzzzzzzzzzzzzzzzzzzzzzzzzz        |                                |
 | Bob      | 30 | Lyon                                          |
 | Charlie  | 22 | Marseille                                     |
 
