@@ -1,8 +1,8 @@
 ListeDesProjets javascript
 
 
-    Chat
-        Statut:
+    * Chat
+
     Demo vite
     googSheetLire
     googSheetRw
