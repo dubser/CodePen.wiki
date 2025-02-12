@@ -1,11 +1,12 @@
 ListeDesProjets javascript
 
+| Nom       | Âge | Ville      |
+|----------|----|-----------|
+| Alice    | 25 | Paris     |
+| Bob      | 30 | Lyon      |
+| Charlie  | 22 | Marseille |
 
-* Chat
-| Nom    | Âge |
-|--------|----:|
-| Alice  |  25 |
-| Bob    |  30 |
+
 Status
     Demo vite
     googSheetLire
