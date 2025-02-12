@@ -1,6 +1,6 @@
 ListeDesProjets javascript
 
-| Nom       | Âge | Ville      |
+| Nom       | Status | Notes      |
 |----------|----|-----------|
 | Alice    | 25 | Paris     |
 | Bob      | 30 | Lyon      |
