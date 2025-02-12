@@ -2,6 +2,10 @@
 
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
+| Common    | ? | ? | ...|
+
+| Projet       | Status |Sauvegarde |Notes |
+|----------|--------|--------|--------|
 | Concurrence    | ? | ? | Démos d'étude et essai de l'asynchronisme |
 
 Les essais de promise chainée sont fonctionelles, les
