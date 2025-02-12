@@ -1,8 +1,8 @@
 **ListeDesProjets javascript**
 
-| Projet       | Status |Sauvegarde |
-|----------|--------|--------|
-| Concurrence    | 25 | 25 |
+| Projet       | Status |Sauvegarde |Notes |
+|----------|--------|--------|--------|
+| Concurrence    | ? | ? | Démos d'étude et essai de l'asynchronisme |
 
 Les essais de promise chainée sont fonctionelles, les
 essayer avec les boutons du panneau WYSIWYG.
