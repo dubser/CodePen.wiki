@@ -8,6 +8,8 @@
 |----------|--------|--------|--------|
 | Concurrence    | ? | ? | Démos d'étude et essai de l'asynchronisme |
 
+**Description**
+
 Les essais de promise chainée sont fonctionelles, les
 essayer avec les boutons du panneau WYSIWYG.
 
