@@ -1,10 +1,10 @@
 ListeDesProjets javascript
 
-| Nom       | Status | Notes      |
-|----------|----|-----------|
-| Alice    | 25 | Paris     |
-| Bob      | 30 | Lyon      |
-| Charlie  | 22 | Marseille |
+| Nom       | Status | Notes                                    |
+|----------|----|-----------------------------------------------|
+| Alice    | 25 | Paris                                         |
+| Bob      | 30 | Lyon                                          |
+| Charlie  | 22 | Marseille                                     |
 
 
 Status
