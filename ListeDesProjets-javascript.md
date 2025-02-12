@@ -1,9 +1,8 @@
-ListeDesProjets javascript
+**ListeDesProjets javascript**
 
-| Nom       | Status |
+| Projet       | Status |
 |----------|--------|
 | Alice    | 25 |
-|----------|--------|
 
 Status
     Demo vite
