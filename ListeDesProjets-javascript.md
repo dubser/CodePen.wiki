@@ -1,9 +1,10 @@
 **ListeDesProjets javascript**
 
+***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
 | Common    | ? | ? | ...|
-
+***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
 | Concurrence    | ? | ? | Démos d'étude et essai de l'asynchronisme |
@@ -29,11 +30,12 @@ plusieurs fonctions et effectue un traitement parallele de plusieurs fonctions
 et termine quand l'une est complétée.....
 
 Le 5e bouton ...... effectue des essais avec Async et Await.
-
+***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
 | Cookies   | ? | ? | ...|
-
+***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
 | Googlesheet   | ? | ? | ...|
+***
