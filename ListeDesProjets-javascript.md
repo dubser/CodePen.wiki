@@ -5,6 +5,7 @@
 | Common   | Actif | SurGitHub | ...|
 
 **Description**
+Dans CodePen certains projets utilisent jsdeliver pour inclure utilV1.js
  
 Appel sans options (les valeurs par défaut s'appliquent)
 const inst_1= new util.dsply("conteneur1");
