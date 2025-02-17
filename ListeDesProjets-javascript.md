@@ -5,7 +5,8 @@
 | Common   | Actif | SurGitHub | ...|
 
 **Description**
- Appel sans options (les valeurs par défaut s'appliquent)
+ 
+Appel sans options (les valeurs par défaut s'appliquent)
 const inst_1= new util.dsply("conteneur1");
  Appel avec options
 const inst_0= new util.dsply("conteneur", {color :'red', width : '40vw'}); 
