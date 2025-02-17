@@ -2,7 +2,7 @@
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-| Common   | Actif | SurGitHub | ...|
+| Common   | Actif | SurGitHub | Utilisé pas PremiersPas|
 
 **Description**
 
@@ -81,5 +81,5 @@ Le 5e bouton ...... effectue des essais avec Async et Await.
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-| PremiersPas   | ? | ? | ...|
+| PremiersPas   | ? | ? |Intégré a CodePen |
 ***
