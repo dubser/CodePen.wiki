@@ -45,7 +45,7 @@ const inst_0= new util.dsply("conteneur", {color :'red', width : '40vw'});
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-| Concurrence    | ? | ? | Démos d'étude et essai de l'asynchronisme |
+| Concurrence    | A terminer | ? | Démos d'étude et essai de l'asynchronisme |
 
 **Description**
 
