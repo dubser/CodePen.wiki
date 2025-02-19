@@ -73,7 +73,7 @@ Le 5e bouton ...... effectue des essais avec Async et Await.
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-| Cookies   | ? | ? | ...|
+| Cookies   | Terminé | ? | Intégré a Codepen|
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
