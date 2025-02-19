@@ -2,7 +2,7 @@
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-| Common   | Actif | SurGitHub | Utilisé pas PremiersPas|
+| Common   | Actif | SurGitHub | Utilisé par PremiersPas|
 
 **Description**
 
