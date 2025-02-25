@@ -105,10 +105,8 @@ https://aws.amazon.com/fr/free/database/?gclid=CjwKCAiA1eO7BhATEiwAm0Ee-ONvLdtt8
 
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-| Googlesheet   | ? | ? | ...|
-***
-| Projet       | Status |Sauvegarde |Notes |
-|----------|--------|--------|--------|
+
+
 | PremiersPas   | Actif | SurGitHub |Intégré a CodePen |
 ***
 **Description**
