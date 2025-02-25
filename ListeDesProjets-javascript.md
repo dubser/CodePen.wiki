@@ -146,6 +146,8 @@ Ajouter fabrique de texte Lorem ipsum
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-| GoogleSheet   | Actif | Sur CodePen | |
+| GoogleSheet   | Actif | Pas encore  |Sur CodePen |
 
 **Description**
+
+Cette app visible sur codepen lit un fichier Google WorkSheet sans utiliser Oauth2
