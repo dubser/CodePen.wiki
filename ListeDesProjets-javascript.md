@@ -142,7 +142,10 @@ Ajouter fabrique de texte Lorem ipsum
  src="https://cdn.jsdelivr.net/npm/lorem-ipsum@2.0.4/dist/lorem-ipsum.min.js"></script> <script> // Générer 3 paragraphes de texte Lorem Ipsum const lorem = LoremIpsum({ units: 'paragraphs', paragraphs: 3 }); // Afficher le texte dans un élément HTML avec l'id "my-text" document.getElementById('my-text').textContent = lorem; </script> 
 
 
-| Googlesheet   | ? | ? | ...|
+
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
+| GoogleSheet   | Actif | Sur CodePen | |
+
+**Description**
