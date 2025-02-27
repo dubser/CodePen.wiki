@@ -99,14 +99,11 @@ Voir aussi ....
 
 js localstorage  qui permet de stocker des objets Js jusqu'à une taille de 5MB.
 
-dynamodb une BD nosql sky .... voir
-
-https://aws.amazon.com/fr/free/database/?gclid=CjwKCAiA1eO7BhATEiwAm0Ee-ONvLdtt8DmauU1p0s0kubjppwKQDb7mWzhy57gqw--ItdLRk-LOEhoC-tcQAvD_BwE&trk=81343a60-45a8-47b4-93a3-2a5a9d652d27&sc_channel=ps&ef_id=CjwKCAiA1eO7BhATEiwAm0Ee-ONvLdtt8DmauU1p0s0kubjppwKQDb7mWzhy57gqw--ItdLRk-LOEhoC-tcQAvD_BwE:G:s&s_kwcid=AL!4422!3!664561084292!p!!g!!open%20source%20database!20334761489!153682109169
+[dynamodb une BD nosql sky .... voir]
+(https://aws.amazon.com/fr/free/database/?gclid=CjwKCAiA1eO7BhATEiwAm0Ee-ONvLdtt8DmauU1p0s0kubjppwKQDb7mWzhy57gqw--ItdLRk-LOEhoC-tcQAvD_BwE&trk=81343a60-45a8-47b4-93a3-2a5a9d652d27&sc_channel=ps&ef_id=CjwKCAiA1eO7BhATEiwAm0Ee-ONvLdtt8DmauU1p0s0kubjppwKQDb7mWzhy57gqw--ItdLRk-LOEhoC-tcQAvD_BwE:G:s&s_kwcid=AL!4422!3!664561084292!p!!g!!open%20source%20database!20334761489!153682109169)
 
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-
-
 | PremiersPas   | Actif | SurGitHub |Intégré a CodePen |
 ***
 **Description**
