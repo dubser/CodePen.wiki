@@ -126,7 +126,7 @@ Ajouter fabrique de texte Lorem ipsum
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-| GoogleSheet   | Actif | Pas encore  |Sur CodePen |
+| GoogleSheet   | Actif | SurGitHub  |Sur CodePen |
 
 **Description**
 
