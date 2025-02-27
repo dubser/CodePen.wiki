@@ -52,8 +52,7 @@ const inst_0= new util.dsply("conteneur", {color :'red', width : '40vw'});
 Les essais de promise chainée sont fonctionelles, les
 essayer avec les boutons du panneau WYSIWYG.
 
-Le 1e bouton TstJson appelle une fonction de promiseJson.js
-[Les explications sur le code sont données par.....](<https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Async_JS/Promises)
+Le 1e bouton TstJson appelle une fonction de promiseJson.js [Les explications sur le code sont données par.....](<https://developer.mozilla.org/fr/docs/Learn_web_development/Extensions/Async_JS/Promises)
 
 Voir les commentaires ajoutés au code de fetchPromise dans promiseJson.js
 
