@@ -28,7 +28,7 @@ clrListWin vide la fenetre et s'appelle pa ex:inst_0.clrListWin("");
 ***
 | Projet       | Status |Sauvegarde |Notes |
 |----------|--------|--------|--------|
-| Concurrence    | A compléter | SurGitHub | Démos d'étude et essai de l'asynchronisme |
+| Concurrence    | A compléter | SurGitHub | Intégré a Codepen Démos d'étude et essai de l'asynchronisme |
 
 **Description**
 
