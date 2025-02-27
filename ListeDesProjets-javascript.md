@@ -13,8 +13,7 @@ const inst_1= new util.dsply("conteneur1");
  Appel avec options
 const inst_0= new util.dsply("conteneur", {color :'red', width : '40vw'}); 
 
- Display crée un affichage a l'intérieur de balises 
- <div id="conteneur"></div> palcées dans le HTML.
+ Display crée un affichage a l'intérieur de balises <div id="conteneur"></div> placées dans le HTML.
 
  Valeurs utilisées si appel de fonction vide Display();
  Les defauts de la définition sont utilisés pour les 
